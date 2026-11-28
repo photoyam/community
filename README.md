@@ -162,6 +162,10 @@ Details are on the [About page](https://photoyam.com/about).
   image is never sent.
 - **Unsaved work is kept locally.** The Pro editor keeps recovery copies and recently
   opened files in your browser's own storage, never on a server. You can delete them.
+- **Your own cloud storage, only if you ask.** On a computer, the "From Google Drive" and
+  "From Dropbox" buttons open a photo from your own account. The file goes straight from
+  your account to your browser, and only after you click the button. On a phone or
+  tablet, the device's own file picker lists those apps instead.
 - **The site itself uses analytics and an ad service.** Pages load Google Analytics and
   Microsoft Clarity for usage statistics, and Google AdSense, which use cookies.
   Visitors in the EEA, UK and Switzerland are asked for consent first. None of them
